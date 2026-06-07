@@ -1,0 +1,7 @@
+{
+    "require": {
+        
+        "google/cloud-storage": "^1.30",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
